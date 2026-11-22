@@ -95,7 +95,33 @@ def cadastrar_pessoa() -> bool:
 
 
 def listar_pessoa() -> bool:
-    pass
+    print("\n === LISTA COMPLETA DE PESSOAS CADASTRADAS ===")
+    try:
+        with sqlite3.connect(DB_PATH) as conn:
+            cursor = conn.cursor()
+            cursor.execute("SELECT cod, nome, altura FROM pessoas ORDER BY nome;")
+            primeiro = cursor.fetchone()
+
+            if not primeiro:
+                print("[AVISO] Nenhuma pessoa foi cadastrada até agora.")
+                return True
+
+            print("\n" + "=" * 45)
+            print(f"{'CÓD':<6} {'NOME':<28} {'ALTURA':>8}")
+            print("-" * 45)
+
+            vcod, vnome, valtura = primeiro
+            print(f"{vcod:<6} {vnome:<28} {valtura:>8}m")
+
+            for vcod, vnome, valtura in cursor:
+                print(f"{vcod:<6} {vnome:<28} {valtura:>8}m")
+
+            print("\n" + "=" * 45)
+
+            return True
+    except sqlite3.Error as e:
+        print(f"[ERRO] Falha ao acessar o banco: {e}")
+        return False
 
 
 def atualizar_pessoa() -> bool:
@@ -107,4 +133,42 @@ def excluir_pessoa() -> bool:
 
 
 def buscar_pessoa_por_nome() -> bool:
-    pass
+    print("\n === BUSCA DE PESSOAS POR NOME ===")
+
+    termo = input("Digite o nome (ou parte dele) para buscar: ").strip()
+
+    if not termo:
+        print("[AVISO] Nenhum termo foi informado.")
+        return False
+
+    try:
+        with sqlite3.connect(DB_PATH) as conn:
+            cursor = conn.cursor()
+            cursor.execute(
+                "SELECT cod, nome, altura FROM pessoas WHERE nome LIKE ? ORDER BY nome;",
+                (f"%{termo}%",),
+            )
+
+            primeiro = cursor.fetchone()
+
+            if not primeiro:
+                print("[AVISO] Nenhuma pessoa foi encontrada com o termo '{termo}'.")
+                return True
+
+            print("\n" + "=" * 45)
+            print(f"{'CÓD':<6} {'NOME':<28} {'ALTURA':>8}")
+            print("-" * 45)
+
+            vcod, vnome, valtura = primeiro
+            print(f"{vcod:<6} {vnome:<28} {valtura:>8}m")
+
+            for vcod, vnome, valtura in cursor:
+                print(f"{vcod:<6} {vnome:<28} {valtura:>8}m")
+
+            print("\n" + "=" * 45)
+
+            return True
+
+    except sqlite3.Error as e:
+        print(f"[ERRO] Falha ao buscar no banco: {e}")
+        return False
