@@ -1,35 +1,35 @@
 # crie uma estrutura capaz de calcular salários de funcionários diferentes
 
 # superclasse
-# | Funcionario {abstract}  |
+# Funcionario {abstract}
 # ---------------------------
-# | **Atributos**           |
-# | + nome                  |
-# | + sal_bruto             |
-# | + salario               |
-# | + sal_min = 1612        |
-# | + inss = 7.5            |
+# **Atributos**
+# + nome
+# + sal_bruto
+# + salario
+# + sal_min = 1612
+# + inss = 7.5
 # ---------------------------
-# | **Métodos**             |
-# | + calc_sal() {abstract} |
-# | + analisar_sal          |
+# **Métodos**
+# + calc_sal() {abstract}
+# + analisar_sal
 
 # subclasse
-# | Horista       |
+# Horista
 # -----------------
-# | **Atributos** |
-# | + valor_hora  |
-# | + horas_trab  |
+# **Atributos**
+# + valor_hora
+# + horas_trab
 # -------------------
-# | **Métodos**   |
-# | + calc_sal()  |
+# **Métodos**
+# + calc_sal()
 
 # subclasse
-# | Mensalista    |
+# Mensalista
 # -----------------
 # -----------------
-# | **Métodos**   |
-# | + calc_sal()  |
+# **Métodos**
+# + calc_sal()
 
 from abc import ABC, abstractmethod
 

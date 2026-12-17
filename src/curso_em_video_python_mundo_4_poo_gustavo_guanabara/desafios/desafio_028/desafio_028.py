@@ -7,12 +7,12 @@
 # - incremento de temperatura de 0.5 grau celsius
 
 
-# | Termostato          |
+# Termostato
 # -----------------------
-# | **Atributos**       |
-# | - __temperatura     |
-# | + @temperatura      |
-# | + @ftemperatura     |
+# **Atributos**
+# - __temperatura
+# + @temperatura
+# + @ftemperatura
 # -----------------------
 
 

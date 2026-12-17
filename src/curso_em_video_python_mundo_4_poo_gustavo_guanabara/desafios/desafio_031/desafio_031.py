@@ -1,15 +1,15 @@
 # crie uma classe que represente um retângulo pelas suas medidas e área.
 
-# | Retângulo       |
+# Retângulo
 # -------------------
-# | **Atributos**   |
-# | # _base         |
-# | # _altura       |
-# | # _area         |
-# | + @ base        |
-# | + @ altura      |
-# | + _area         |
-# | + @medidas      |
+# **Atributos**
+# # _base
+# # _altura
+# # _area
+# + @ base
+# + @ altura
+# + _area
+# + @medidas
 # -------------------
 
 

@@ -1,31 +1,31 @@
 # simule o sistema de batalha entre personagens de um RPG
 
 # superclasse
-# | Personagem {abstract}
+# Personagem {abstract}
 # -------------------------
-# | **Atributos**         |
-# | + nome                |
-# | + vida                |
-# | + golpes              |
+# **Atributos**
+# + nome
+# + vida
+# + golpes
 # -------------------------
-# | **Métodos**           |
-# | + atacar(alvo, forca) |
-# | + receber_dano(dano)  |
-# | + curar {abstract}    |
+# **Métodos**
+# + atacar(alvo, forca)
+# + receber_dano(dano)
+# + curar {abstract}
 
 # subclasse
-# | Guerreiro            |
+# Guerreiro
 # ------------------------
 # ------------------------
-# | **Métodos**          |
-# | + curar() |
+# **Métodos**
+# + curar()
 
 # subclasse
-# | Mago                 |
+# Mago
 # ------------------------
 # ------------------------
-# | **Métodos**          |
-# | + curar()            |
+# **Métodos**
+# + curar()
 
 from abc import ABC, abstractmethod
 from random import choice, randint

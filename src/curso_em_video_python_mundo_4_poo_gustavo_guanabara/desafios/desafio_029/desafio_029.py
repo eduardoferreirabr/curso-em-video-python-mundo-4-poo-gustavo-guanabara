@@ -1,14 +1,14 @@
 # simule um diário secreto orientado a objetos
 
-# | Diario          |
+# Diario
 # -------------------
-# | **Atributos**   |
-# | - __segredos[]  |
-# | - __senha       |
+# **Atributos**
+# - __segredos[]
+# - __senha
 # -------------------
-# | **Métodos**     |
-# | + escrever(msg) |
-# | + ler(senha)    |
+# **Métodos**
+# + escrever(msg)
+# + ler(senha)
 
 
 class Diario:

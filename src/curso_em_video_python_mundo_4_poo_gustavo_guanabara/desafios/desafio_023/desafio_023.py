@@ -2,34 +2,34 @@
 # implemente o seguinte diagrama de classes
 
 # superclasse
-# | Poligono {abstract}      |
+# Poligono {abstract}
 # ----------------------------
-# | **Atributos**            |
-# | + qtd_lados              |
+# **Atributos**
+# + qtd_lados
 # ----------------------------
-# | **Métodos**              |
-# | + perimetro() {abstract} |
-# | + area() {abstract}      |
+# **Métodos**
+# + perimetro() {abstract} |
+# + area() {abstract}
 
 # subclasse
-# | Quadrado                 |
+# Quadrado
 # ----------------------------
-# | **Atributos**            |
-# | + lado                   |
+# **Atributos**
+# + lado
 # ----------------------------
-# | **Métodos**              |
-# | + perimetro()            |
-# | + area()                 |
+# **Métodos**
+# + perimetro()
+# + area()
 
 # subclasse
-# | Circulo                  |
+# Circulo
 # ----------------------------
-# | **Atributos**            |
-# | + raio                   |
+# **Atributos**
+# + raio
 # ----------------------------
-# | **Métodos**              |
-# | + perimetro()            |
-# | + area()                 |
+# **Métodos**
+# + perimetro()
+# + area()
 
 import math
 from abc import ABC, abstractmethod

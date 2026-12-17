@@ -1,13 +1,13 @@
 # crie uma classe que gerencie a hash SHA256 de uma senha
 
-# | Credencial      |
+# Credencial
 # -------------------
-# | **Atributos**   |
-# | + @senha        |
-# | - __hash        |
+# **Atributos**
+# + @senha
+# - __hash
 # -------------------
-# | **Métodos**     |
-# | + validar(chave)|
+# **Métodos**
+# + validar(chave)
 
 from hashlib import sha256
 

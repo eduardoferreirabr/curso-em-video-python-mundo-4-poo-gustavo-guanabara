@@ -1,38 +1,38 @@
 # simule uma cafeteira orientada a objetos
 
 # superclasse
-# | BebidaQuente {abstract}    |
+# BebidaQuente {abstract}
 # ----------------------------
 # ----------------------------
-# | **Métodos**                |
-# | + preparar()               |
-# | + ferver_agua()            |
-# | + misturar() {abstract}    |
-# | + servir() {abstract}      |
+# **Métodos**
+# + preparar()
+# + ferver_agua()
+# + misturar() {abstract}
+# + servir() {abstract}
 
 # subclasse
-# | Café          |
+# Café
 # -----------------
 # -----------------
-# | **Métodos**   |
-# | + misturar()  |
-# | + servir()    |
+# **Métodos**
+# + misturar()
+# + servir()
 
 # subclasse
-# | Cha           |
+# Cha
 # -----------------
 # -----------------
-# | **Métodos**   |
-# | + misturar()  |
-# | + servir()    |
+# **Métodos**
+# + misturar()
+# + servir()
 
 # subclasse
-# | Leite         |
+# Leite
 # -----------------
 # -----------------
-# | **Métodos**   |
-# | + misturar()  |
-# | + servir()    |
+# **Métodos**
+# + misturar()
+# + servir()
 
 # ------------------------------------------------------
 

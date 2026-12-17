@@ -1,41 +1,41 @@
 # crie classes capazes de calcular fretes de veículos diferentes.
 
 # superclasse
-# | Transporte {abstract}     |
+# Transporte {abstract}
 # -----------------------------
-# | **Atributos**             |
-# | + distancia               |
-# | + frete                   |
+# **Atributos**
+# + distancia
+# + frete
 # -----------------------------
-# | **Métodos**               |
-# | + calc_frete() {abstract} |
+# **Métodos**
+# + calc_frete() {abstract}
 
 # subclasse
-# | Moto            |
+# Moto
 # -------------------
-# | **Atributos**   |
-# | + fator = 0.50  |
+# **Atributos**
+# + fator = 0.50
 # -------------------
-# | **Métodos**     |
-# | + calc_frete()  |
+# **Métodos**
+# + calc_frete()
 
 # subclasse
-# | Caminhao        |
+# Caminhao
 # -------------------
-# | **Atributos**   |
-# | + fator = 1.20  |
+# **Atributos**
+# + fator = 1.20
 # -------------------
-# | **Métodos**     |
-# | + calc_frete()  |
+# **Métodos**
+# + calc_frete()
 
 # subclasse
-# | Drone           |
+# Drone
 # -------------------
-# | **Atributos**   |
-# | + fator = 9.50  |
+# **Atributos**
+# + fator = 9.50
 # -------------------
-# | **Métodos**     |
-# | + calc_frete()  |
+# **Métodos**
+# + calc_frete()
 
 # moto: frete é livre
 # caminhão: frete mínimo de 50 km
